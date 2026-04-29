@@ -1,0 +1,17 @@
+name: Build Docker Image
+
+on:
+ push:
+  branches:
+
+  ["main"]jobs:
+   build:
+    runs-on:
+
+    ubantu-latest steps:
+     -name:
+      Build Docker image run: docker build-t my-app.
+      
+  
+ 
+  
